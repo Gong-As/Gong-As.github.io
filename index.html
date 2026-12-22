@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gong-As — Embedded Systems Engineer</title>
+<meta name="description" content="Embedded systems engineer building firmware and hardware for ESP32-based IoT devices. Projects in firmware, PCB design, and connected systems.">
+<style>
+  :root {
+    --bg: #f6f7f9;
+    --card: #ffffff;
+    --ink: #1a1d21;
+    --muted: #5b6470;
+    --line: #e2e6ea;
+    --accent: #1f6feb;
+    --accent-soft: #eaf1fd;
+    --mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 24px; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  header { padding: 72px 0 40px; border-bottom: 1px solid var(--line); }
+  .eyebrow {
+    font-family: var(--mono);
+    font-size: 13px;
+    color: var(--accent);
+    letter-spacing: .04em;
+    margin: 0 0 14px;
+  }
+  h1 { font-size: 34px; line-height: 1.2; margin: 0 0 10px; font-weight: 650; letter-spacing: -.02em; }
+  .tagline { font-size: 18px; color: var(--muted); margin: 0 0 22px; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; }
+  .links a {
+    font-size: 14px; padding: 7px 14px; border: 1px solid var(--line);
+    border-radius: 7px; background: var(--card); color: var(--ink);
+  }
+  .links a:hover { border-color: var(--accent); color: var(--accent); text-decoration: none; }
+
+  section { padding: 44px 0; border-bottom: 1px solid var(--line); }
+  h2 { font-size: 14px; font-family: var(--mono); text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin: 0 0 22px; font-weight: 600; }
+  .about p { margin: 0 0 14px; max-width: 680px; }
+  .about p:last-child { margin-bottom: 0; }
+
+  .project { display: grid; grid-template-columns: 200px 1fr; gap: 28px; padding: 26px 0; border-bottom: 1px solid var(--line); }
+  .project:first-of-type { padding-top: 0; }
+  .project:last-child { border-bottom: none; padding-bottom: 0; }
+  .thumb {
+    background: var(--card); border: 1px solid var(--line); border-radius: 9px;
+    height: 132px; display: flex; align-items: center; justify-content: center;
+    overflow: hidden; padding: 10px;
+  }
+  .thumb img { max-width: 100%; max-height: 100%; object-fit: contain; }
+  .p-title { font-size: 19px; font-weight: 600; margin: 0 0 4px; }
+  .p-sub { font-family: var(--mono); font-size: 12.5px; color: var(--muted); margin: 0 0 12px; }
+  .p-desc { margin: 0 0 12px; font-size: 14.5px; }
+  .bullets { margin: 0 0 14px; padding-left: 18px; font-size: 14px; }
+  .bullets li { margin-bottom: 5px; }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
+  .tag { font-family: var(--mono); font-size: 11.5px; background: var(--accent-soft); color: var(--accent); padding: 3px 9px; border-radius: 5px; }
+  .p-links { display: flex; flex-wrap: wrap; gap: 16px; font-size: 14px; }
+
+  .skills { display: grid; grid-template-columns: 150px 1fr; gap: 10px 20px; font-size: 14px; }
+  .skills dt { font-family: var(--mono); font-size: 12.5px; color: var(--muted); padding-top: 3px; }
+  .skills dd { margin: 0; }
+
+  footer { padding: 32px 0 60px; color: var(--muted); font-size: 13px; }
+
+  @media (max-width: 640px) {
+    header { padding-top: 48px; }
+    h1 { font-size: 28px; }
+    .project { grid-template-columns: 1fr; gap: 16px; }
+    .thumb { height: 160px; }
+    .skills { grid-template-columns: 1fr; gap: 2px; }
+    .skills dt { padding-top: 10px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <p class="eyebrow">Embedded systems · Firmware · Hardware</p>
+    <h1>Gong-As</h1>
+    <p class="tagline">Embedded systems engineer. I build firmware and PCBs for connected devices.</p>
+    <div class="links">
+      <a href="https://github.com/Gong-As" target="_blank" rel="noopener">GitHub</a>
+      <a href="mailto:gong_astra@outlook.com">Email</a>
+      <a href="#projects">Projects</a>
+    </div>
+  </header>
+
+  <section class="about" id="about">
+    <h2>About</h2>
+    <p>I design and build embedded systems end to end — from schematic and PCB layout to firmware and testing. My work centers on ESP32-based devices, where I focus on non-blocking firmware design, sensor integration, and reliable hardware–software interaction.</p>
+    <p>I care about the details that make hardware work in the real world: debugging signal conflicts, designing for power loss, and documenting every failure so it does not happen twice.</p>
+  </section>
+
+  <section id="projects">
+    <h2>Selected projects</h2>
+
+    <article class="project">
+      <div class="thumb">
+        <img src="https://raw.githubusercontent.com/Gong-As/restlight-smart-sleep-light/main/hardware/pcb_top.png" alt="RestLight PCB top view">
+      </div>
+      <div>
+        <h3 class="p-title">RestLight — Smart Sleep Companion</h3>
+        <p class="p-sub">ESP32-C3 · firmware + custom PCB</p>
+        <p class="p-desc">A bedside smart lamp with a non-blocking state machine, local web console, sensor logging, and a rule-based sleep score — built from schematic to 3D-printed enclosure.</p>
+        <ul class="bullets">
+          <li><strong>Non-blocking firmware:</strong> millis()-driven state machine, no delay() — web, sensors, and LEDs stay responsive.</li>
+          <li><strong>Full hardware stack:</strong> 2-layer PCB (DRC clean), schematic, and 3D-printable enclosure.</li>
+          <li><strong>Debug-driven:</strong> 29 documented failures, each with root cause and fix. Power-loss-safe data in NVS.</li>
+        </ul>
+        <div class="tags">
+          <span class="tag">ESP32-C3</span><span class="tag">C/C++</span><span class="tag">PlatformIO</span>
+          <span class="tag">I²C / SPI / UART</span><span class="tag">WS2812B</span><span class="tag">PCB</span>
+        </div>
+        <div class="p-links">
+          <a href="https://github.com/Gong-As/restlight-smart-sleep-light" target="_blank" rel="noopener">Code</a>
+          <a href="https://github.com/Gong-As/restlight-smart-sleep-light/blob/main/DEBUG_LOG.md" target="_blank" rel="noopener">Debugging log</a>
+          <a href="https://github.com/Gong-As/restlight-smart-sleep-light/tree/main/hardware" target="_blank" rel="noopener">Hardware</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="project">
+      <div class="thumb">
+        <img src="https://raw.githubusercontent.com/Gong-As/ducttape-smartcar/main/hardware/pcb_top.png" alt="Smart car PCB top view">
+      </div>
+      <div>
+        <h3 class="p-title">DuctTape Smart Car</h3>
+        <p class="p-sub">ESP32-C3 · motor control + web console</p>
+        <p class="p-desc">An ESP32-C3 car controlled entirely from a browser — PWM motor control, OLED expressions, buzzer melodies, and an autonomous square-path routine, on a custom 2-layer PCB.</p>
+        <ul class="bullets">
+          <li><strong>Web control:</strong> SoftAP + WebServer, no app required — drive and switch modes from any browser.</li>
+          <li><strong>Motion system:</strong> TB6612FNG driver, three PWM speed levels, one-tap square path.</li>
+          <li><strong>Hardware:</strong> 85 × 65 mm 2-layer board, DRC passed, with schematic and assembly docs.</li>
+        </ul>
+        <div class="tags">
+          <span class="tag">ESP32-C3</span><span class="tag">C/C++</span><span class="tag">PWM</span>
+          <span class="tag">TB6612FNG</span><span class="tag">SSD1306 OLED</span><span class="tag">PCB</span>
+        </div>
+        <div class="p-links">
+          <a href="https://github.com/Gong-As/ducttape-smartcar" target="_blank" rel="noopener">Code</a>
+          <a href="https://github.com/Gong-As/ducttape-smartcar/tree/main/hardware" target="_blank" rel="noopener">Hardware</a>
+        </div>
+      </div>
+    </article>
+
+  </section>
+
+  <section id="skills">
+    <h2>Technical skills</h2>
+    <dl class="skills">
+      <dt>Microcontrollers</dt><dd>ESP32-C3, Arduino</dd>
+      <dt>Languages</dt><dd>C/C++, embedded C</dd>
+      <dt>Firmware</dt><dd>Non-blocking state machines, WebServer / SoftAP, sensor drivers, NVS persistence</dd>
+      <dt>Peripherals</dt><dd>I²C, SPI, UART, PWM, ADC, WS2812B, OLED, RTC, PIR</dd>
+      <dt>Hardware</dt><dd>Schematic capture, 2-layer PCB layout, DRC, assembly, 3D enclosures</dd>
+      <dt>Tools</dt><dd>PlatformIO, KiCad / JLC EDA, Git, VS Code</dd>
+    </dl>
+  </section>
+
+  <footer>
+    <p>Built with plain HTML and CSS. <a href="https://github.com/Gong-As" target="_blank" rel="noopener">github.com/Gong-As</a></p>
+  </footer>
+
+</div>
+</body>
+</html>
